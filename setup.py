@@ -23,7 +23,7 @@ setuptools.setup(
     install_requires=[
         "boto3>=1.12.28",
         "centrosome~=1.2.2",
-        "docutils==0.15.2",
+        "docutils==0.23.1",
         "future>=0.18.2",
         "fsspec>=2021.11.0",
         "h5py~=3.6.0",
